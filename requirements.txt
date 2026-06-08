@@ -1,0 +1,4 @@
+numpy>=1.21
+pyargus>=1.1
+# optional, only needed for the live explorer / headless figures:
+# matplotlib>=3.5

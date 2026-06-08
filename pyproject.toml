@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "krakensdr-sim"
+version = "0.1.0"
+description = "Signal-level KrakenSDR direction-finding simulator (coherent IQ + MUSIC)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Piers Jennings" }]
+keywords = ["krakensdr", "direction-finding", "doa", "music", "sdr", "rf"]
+dependencies = ["numpy>=1.21", "pyargus>=1.1"]
+
+[project.optional-dependencies]
+explorer = ["matplotlib>=3.5"]
+
+[tool.setuptools]
+packages = ["krakensdr_sim"]
